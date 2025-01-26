@@ -4,10 +4,10 @@
 
 
 :root {
-  --color-primary: #000000;
-  --color-secondary: #5800ff;
-  --color-tertiary:#e900ff;
-  --color-quaternary:#ffc600;
+  --color-primary: #1d1616;
+  --color-secondary: #8E1616;
+  --color-tertiary:#d84040;
+  --color-quaternary:#EEEEEE;
 }
 
 body {

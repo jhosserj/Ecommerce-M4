@@ -1,0 +1,70 @@
+.card {
+     background: #fff;
+     border-radius: 10px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+     overflow: hidden;
+     max-width: 250px;
+     transition: transform 0.3s ease, box-shadow 0.3s ease;
+       
+ }
+      
+   .card:hover {
+     transform: translateY(-10px);
+     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+   }
+      
+      /* Image section */
+   .cardImage img {
+     width: 100%;
+     height: auto;
+     display: block;
+   }
+      
+   /* Content section */
+   .cardContent {
+     padding: 15px;
+   }
+      
+   .cardTitle {
+     font-size: 1.2rem;
+     margin: 0;
+     color: #333;
+   }
+      
+   .cardDescription {
+     font-size: 0.9rem;
+     color: #777;
+     margin: 10px 0;
+   }
+      
+   /* Footer section */
+   .cardFooter {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-top: 10px;
+   }
+   
+   .cardPrice {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+   }
+
+    .cardPrice:hover {
+     background-color: #0056b3;
+    }
+
+    .CardContainer {
+        width: 100vw;
+        padding: 35px;
+        display: flex;
+        justify-content: space-evenly;
+    }
+ 
+ 

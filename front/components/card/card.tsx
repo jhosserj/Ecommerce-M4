@@ -1,90 +1,42 @@
 import React from 'react'
+import Image from 'next/image';
+import styles from './card.module.css';
+import { Products } from '../../interfaces/products';
 
-const card = () => {
+interface Props {
+  product: Products;
+}
+const card = ({product}: Props) => {
+  const {title, price, description, image, name} = product;
   return (
-    <div>
-      
-    </div>
+    
+   <div className={styles.CardContainer}>
+  <div className={styles.card}>
+  <div className={styles.cardImage}>
+  <Image 
+  src={image}
+  alt={name}
+  width={400}
+  height={400}
+  />
+  </div>
+  <div className={styles.cardContent}>
+  <h3 className={styles.cardTitle}>{title}</h3>
+  <p className={styles.cardDescription}> {description} </p>
+  <div className={styles.cardFooter}>
+  <span className={styles.cardPrice}>{price}</span>
+  <button className={styles.cardButton}>Add to Cart</button>
+      </div>
+      </div>
+      </div>
+      </div> 
   )
 }
 
-export default card
 
 
 
-{/* <div className='CardStiles'>
-       <div className="card">
-    <div className="card-image">
-      <img src="https://www.pngarts.com/files/8/Apple-iPhone-11-Download-PNG-Image.png" alt="Product Image"/>
-    </div>
-    <div className="card-content">
-      <h3 className="card-title">Product Title</h3>
-      <p className="card-description">This is a brief description of the product. It can contain key details about the item.</p>
-      <div className="card-footer">
-        <span className="card-price">$49.99</span>
-        <button className="card-button">Add to Cart</button>
-      </div>
-    </div>
-  </div>
-    </div> */}
 
-    // .card {
-    //     background: #fff;
-    //     border-radius: 10px;
-    //     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    //     overflow: hidden;
-    //     max-width: 250px;
-    //     transition: transform 0.3s ease, box-shadow 0.3s ease;
-       
-    // }
       
-    //   .card:hover {
-    //     transform: translateY(-10px);
-    //     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-    //   }
-      
-    //   /* Image section */
-    //   .card-image img {
-    //     width: 100%;
-    //     height: auto;
-    //     display: block;
-    //   }
-      
-    //   /* Content section */
-    //   .card-content {
-    //     padding: 15px;
-    //   }
-      
-    //   .card-title {
-    //     font-size: 1.2rem;
-    //     margin: 0;
-    //     color: #333;
-    //   }
-      
-    //   .card-description {
-    //     font-size: 0.9rem;
-    //     color: #777;
-    //     margin: 10px 0;
-    //   }
-      
-    //   /* Footer section */
-    //   .card-footer {
-    //     display: flex;
-    //     justify-content: space-between;
-    //     align-items: center;
-    //     margin-top: 10px;
-    //   }
-    //   }
-
-    // const nextConfig: NextConfig = {
-    //     images: {
-    //       remotePatterns: [
-    //         {
-    //           protocol: 'https',
-    //           hostname: '*',
-    //           port: ''
-    //         }
-    //       ]
-    //     }
-    //   };
-    // para las imagenes
+      export default card
+   

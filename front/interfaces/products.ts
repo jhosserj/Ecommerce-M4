@@ -1,11 +1,11 @@
 export interface Products {
-    id: number;
+    title?: string;
     name: string;
-    description: string;
     price: number;
-    stock: number;
+    description: string;
     image: string;
     categoryId: number;
+    stock: number;
 }
 
 
