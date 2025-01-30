@@ -1,8 +1,11 @@
-import React from 'react'
-
-const Cart = () => {
-     return <h1>Cart</h1>
-  
-}
-
-export default Cart
+const Cart: React.FC = () => {
+     return (
+       <div>
+         <h1>Carrito de Compras</h1>
+         <p>Elementos en tu carrito</p>
+       </div>
+     );
+   };
+   
+   export default Cart;
+   

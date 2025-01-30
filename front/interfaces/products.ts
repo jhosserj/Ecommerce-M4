@@ -1,5 +1,6 @@
 export interface Products {
     title?: string;
+    id: number;
     name: string;
     price: number;
     description: string;

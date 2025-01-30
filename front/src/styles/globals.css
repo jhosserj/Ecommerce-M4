@@ -9,11 +9,33 @@
   --color-tertiary:#d84040;
   --color-quaternary:#EEEEEE;
 }
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
 body {
   font-family: var(--font-primary);
   background-color: var(--color-primary);
   color: var(--color-quaternary);
+  display: grip;
+  flex-direction: column;
+  /* min-height: 100vh; */
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 100vw;
+}
+
+.bleed {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 1rem;
+} 
+
+
+.footer {
+  margin-top: auto;
+
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -42,20 +64,5 @@ h6 {
 
 
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}

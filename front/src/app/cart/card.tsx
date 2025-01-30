@@ -1,20 +1,20 @@
 import React from 'react'
 import Image from 'next/image';
 import styles from './card.module.css';
-import { Products } from '../../interfaces/products';
+import { Products } from '../../../interfaces/products';
 
 interface Props {
   product: Products;
 }
 const card = ({product}: Props) => {
-  const {title, price, description, image, name} = product;
+  const {title, price, description, name} = product;
   return (
     
    <div className={styles.CardContainer}>
   <div className={styles.card}>
   <div className={styles.cardImage}>
   <Image 
-  src={image}
+  src="https://th.bing.com/th/id/OIP.4KQCRNUuTlHVMext7_lOvgHaEK?rs=1&pid=ImgDetMain"
   alt={name}
   width={400}
   height={400}

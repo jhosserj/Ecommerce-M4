@@ -1,5 +1,5 @@
 import React from 'react'
-import Card from '../../components/card/card'
+import Card from './cart/card';
 import {productsMock} from '../../mock/productsMock';
 import { Fragment } from 'react';
  export const Home = () => {

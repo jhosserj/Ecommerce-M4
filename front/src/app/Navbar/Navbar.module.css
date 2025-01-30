@@ -1,0 +1,17 @@
+.navbar {
+    background-color: var(--color-secondary);
+}
+
+.navbar__itemContainer {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+   
+
+
+}
+
+.navbar__item--dark {
+    font-size: 0.75rem;
+    text-decoration: none;
+}
