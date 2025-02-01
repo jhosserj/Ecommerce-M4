@@ -2,13 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
-
 :root {
+  --font-primary: 'Arial', sans-serif;
+  --font-secondary: 'Arial', sans-serif;
   --color-primary: #1d1616;
   --color-secondary: #8E1616;
-  --color-tertiary:#d84040;
-  --color-quaternary:#EEEEEE;
+  --color-tertiary: #d84040;
+  --color-quaternary: #EEEEEE;
 }
+
 .antialiased {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -18,11 +20,11 @@ body {
   font-family: var(--font-primary);
   background-color: var(--color-primary);
   color: var(--color-quaternary);
-  display: grip;
-  flex-direction: column;
-  /* min-height: 100vh; */
+  /* display: grid;
+  min-height: 100vh; */
   grid-template-rows: auto 1fr auto;
   grid-template-columns: 100vw;
+  @apply min-h-screen grip grid-rows-[auto_1fr_auto]
 }
 
 .bleed {
@@ -30,39 +32,37 @@ body {
   margin: 0 auto;
   width: 100%;
   padding: 0 1rem;
-} 
-
+}
 
 .footer {
   margin-top: auto;
-
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-secondary);
-  font-weight:  700;
+  font-weight: 700;
 }
 
 h1 {
   font-size: 2.5rem;
 }
+
 h2 {
   font-size: 2rem;
 }
+
 h3 {
   font-size: 1.5rem;
 }
+
 h4 {
   font-size: 1.25rem;
 }
+
 h5 {
   font-size: 1rem;
 }
+
 h6 {
   font-size: 0.75rem;
 }
-
-
-
-
-
