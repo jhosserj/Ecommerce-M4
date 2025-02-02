@@ -2,9 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-gray-200, currentColor);
+  }
+}
+.grip {
+  cursor: grab;
+}
+
 :root {
-  --font-primary: 'Arial', sans-serif;
-  --font-secondary: 'Arial', sans-serif;
+  --font-primary: 'Roboto', sans-serif;
+  --font-secondary: 'Nunito', sans-serif;
   --color-primary: #1d1616;
   --color-secondary: #8E1616;
   --color-tertiary: #d84040;
@@ -18,13 +31,8 @@
 
 body {
   font-family: var(--font-primary);
-  background-color: var(--color-primary);
   color: var(--color-quaternary);
-  /* display: grid;
-  min-height: 100vh; */
-  grid-template-rows: auto 1fr auto;
-  grid-template-columns: 100vw;
-  @apply min-h-screen grip grid-rows-[auto_1fr_auto]
+  @apply min-h-screen grip grid-rows-[auto_1fr_auto] grid-col-1 bg-primary;
 }
 
 .bleed {
